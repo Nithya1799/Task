@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+
+.layout {
+  display: flex;
+}
+
+
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: linear-gradient(180deg, #4c1d95, #1e1b4b);
+  padding: 20px;
+}
+
+.logo {
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  background: #7c3aed;
+}
+
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.topbar input {
+  width: 300px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.purple { background: linear-gradient(135deg, #7c3aed, #9333ea); }
+.blue   { background: linear-gradient(135deg, #2563eb, #3b82f6); }
+.green  { background: linear-gradient(135deg, #16a34a, #22c55e); }
+.red    { background: linear-gradient(135deg, #dc2626, #ef4444); }

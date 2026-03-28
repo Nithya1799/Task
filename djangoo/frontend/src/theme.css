@@ -1,0 +1,88 @@
+:root {
+  /* Light Theme Colors */
+  --bg-light: #f0f4ff;           /* light background */
+  --card-light: #ffffff;         /* white card */
+  --text-light: #000000;         /* black text */
+  --navbar-light: #6a5acd;       /* purple/blue navbar */
+  --btn-light: #1e90ff;          /* blue buttons */
+
+  /* Dark Theme Colors */
+  --bg-dark: #121212;            /* dark background */
+  --card-dark: #1e1e1e;          /* dark card */
+  --text-dark: #e0e0e0;          /* light text */
+  --navbar-dark: #4b0082;        /* dark purple navbar */
+  --btn-dark: #00bfff;           /* bright blue button */
+
+  /* Card accent colors */
+  --project-card: #8a2be2;       /* blue/purple */
+  --task-card: #1e90ff;          /* sky blue */
+  --chatbot-card: #7fff00;       /* light green */
+  --dashboard-card: #ff69b4;     /* pinkish accent */
+}
+
+/* Body background and text */
+body {
+  background-color: var(--bg-light);
+  color: var(--text-light);
+  font-family: Arial, sans-serif;
+}
+
+body.dark {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+/* Navbar styling */
+.navbar {
+  border-radius: 10px;
+}
+
+body:not(.dark) .navbar {
+  background-color: var(--navbar-light) !important;
+  color: #fff;
+}
+
+body.dark .navbar {
+  background-color: var(--navbar-dark) !important;
+  color: #fff;
+}
+
+/* Card common style */
+.card-custom {
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.2);
+}
+
+/* Card colors for each page */
+.project-card { background-color: var(--project-card); color: #fff; }
+.task-card { background-color: var(--task-card); color: #fff; }
+.chatbot-card { background-color: var(--chatbot-card); color: #000; }
+.dashboard-card { background-color: var(--dashboard-card); color: #fff; }
+
+/* Button colors */
+.btn-primary {
+  background-color: var(--btn-light);
+  border-color: var(--btn-light);
+}
+
+body.dark .btn-primary {
+  background-color: var(--btn-dark);
+  border-color: var(--btn-dark);
+}
+
+/* Input fields */
+input, textarea, select {
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+/* Dark mode input fields */
+body.dark input, body.dark textarea, body.dark select {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+  border: 1px solid #555;
+}
+

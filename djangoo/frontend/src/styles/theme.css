@@ -1,0 +1,103 @@
+/* theme.css */
+
+/* -----------------------------
+   Body and Global Styles
+--------------------------------*/
+body {
+  background-color: #f4f4f4; /* Light background */
+  color: #000;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Dark mode */
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+/* -----------------------------
+   Card Styles
+--------------------------------*/
+.card-custom {
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Project/Task/Chatbot Cards */
+.card-purple {
+  background-color: #6a5acd; /* Purple */
+  color: white;
+}
+
+.card-blue {
+  background-color: #1e90ff; /* Blue */
+  color: white;
+}
+
+.card-black {
+  background-color: #000; /* Black */
+  color: white;
+}
+
+/* Dashboard Cards with gradient */
+.dashboard-card {
+  background: linear-gradient(135deg, #6a5acd, #1e90ff);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* -----------------------------
+   Buttons
+--------------------------------*/
+.btn-light {
+  background-color: white;
+  color: #6a5acd;
+  border: none;
+}
+
+.btn-light:hover {
+  background-color: #e0e0e0;
+}
+
+.btn-dark {
+  background-color: #000;
+  color: white;
+  border: none;
+}
+
+.btn-dark:hover {
+  background-color: #222;
+}
+
+/* -----------------------------
+   Inputs and Textarea
+--------------------------------*/
+input.form-control,
+textarea.form-control,
+select.form-control {
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+/* -----------------------------
+   Misc
+--------------------------------*/
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
